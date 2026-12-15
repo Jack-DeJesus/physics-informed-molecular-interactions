@@ -2,7 +2,7 @@
 
 Jackson De Jesus · PHY4936 final project · Fall 2026
 
-This project tests whether explicit long-range physics helps a neural network predict interaction energies for pairs of biomolecular fragments. It compares a local model with a 4.5 Å cutoff against an augmented model with Coulomb and damped dispersion terms. Both models train on close-contact dimers from a subset of DES370K, using CCSD(T) interaction energies as targets.
+For this project, I wanted to see if adding long range physics inspired by D. E. Shaw Research (https://arxiv.org/abs/2612.04288) would help a neural network predict how strongly two biomolecular fragments interact. I started with a Behler–Parrinello style MLP with a 4.5 Å cutoff, then built a second version that adds Coulomb and damped dispersion terms. I trained both models on close contact dimers from DES370K using CCSD(T) interaction energies as the targets. Then I tested them on dimers that were farther apart to see how well each model held up. On those pairs, adding the physics terms brought the mean absolute error down from 0.437 to 0.113 kcal/mol.
 
 ## Results
 
