@@ -1,0 +1,8 @@
+/DES370K.csv
+/DES370K.zip
+/.venv/
+.ipynb_checkpoints/
+.virtual_documents/
+__pycache__/
+.DS_Store
+/project_walkthrough.md
