@@ -17,6 +17,8 @@ Mean absolute error in kcal/mol, from the saved notebook run.
 
 The physics-augmented model reduced mean absolute error by about 74% on far pairs and 81% on far charged pairs. Its Coulomb term had a Pearson correlation of 0.993 with the reference SAPT0 electrostatic component. Training used the total interaction energy as the target.
 
+![Line chart comparing both models’ mean absolute error by distance. The physics-augmented model has lower error across the plotted distance bins.](figures/error-by-distance.png)
+
 ## Run the notebook
 
 Open [the project notebook](JackDeJesusFinalProjects.ipynb) to read the analysis and view the saved plots. To rerun the experiments locally, execute these commands from the repository root.
